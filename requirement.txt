@@ -1,0 +1,11 @@
+torch
+mmcv==1.7.0
+mmpose==1.3.2
+mmdet
+mmengine
+opencv-python
+scikit-learn
+scipy
+numpy==1.26.4
+matplotlib
+joblib
